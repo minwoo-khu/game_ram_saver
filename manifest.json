@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "GameMode RAM Saver_ButtonToggle",
+  "version": "1.2.0",
+  "description": "When ON: keep only one non-whitelisted tab alive. Whitelisted domains are never unloaded. Popup manages whitelist.",
+  "permissions": ["tabs", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_title": "GameMode RAM Saver",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "service_worker.js"
+  },
+  "icons": {
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Game RAM Saver</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="row">
+        <div>
+          <div class="title">Game RAM Saver</div>
+          <div class="subtitle">Protected list = never unload</div>
+        </div>
+        <button id="toggleBtn" class="toggle">...</button>
+      </div>
+
+      <div class="section">
+        <div class="sectionTitle">Protected domains</div>
+
+        <div class="addRow">
+          <input id="domainInput" type="text" placeholder="e.g. example.com or https://example.com" />
+          <button id="addBtn">+</button>
+        </div>
+
+        <ul id="list" class="list"></ul>
+
+        <div class="hint">
+          - Domains in this list will never be discarded.<br/>
+          - Subdomains are covered (e.g. www.example.com).
+        </div>
+      </div>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
